@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env/
+
+# Large / generated files
+structure/*.pdb
+structure/*.pse
+
+# Figures (optional – keep if you want)
+# figures/*.png
